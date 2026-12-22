@@ -1,0 +1,16 @@
+{
+  "model": "RandomForest",
+  "run_id": "4ebe80ac0bdc4e41b9d9efbab75a0460",
+  "dataset_sha256": "a4a69290dc8b82b46f1ea48501000b90473be886c5f4341788833f43d64dd95e",
+  "original_counts": {
+    "Pulli": 27,
+    "Sikku": 28,
+    "Padi": 28,
+    "Lotus": 21
+  },
+  "train_count": 78,
+  "test_count": 26,
+  "macro_f1": 0.5643665158371041,
+  "accuracy": 0.5769230769230769,
+  "note": "Held-out images from this small user-curated dataset; not a real-world accuracy guarantee."
+}

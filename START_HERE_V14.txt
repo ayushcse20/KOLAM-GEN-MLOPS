@@ -1,0 +1,10 @@
+KOLAM GEN V14
+==============
+Open this folder in a terminal and run:
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py
+
+No visible seed controls or image/pixel resolution controls appear in the generator.
+Choose a family, rendering style, detail, and click Generate.
+Reconstruction has an OPTIONAL, experimental four-image type suggestion.
+Read V14_UPDATE_NOTES.md for changes, tests, and important limitations.

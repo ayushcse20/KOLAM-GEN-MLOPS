@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+       Pulli       0.20      0.29      0.24         7
+       Sikku       0.36      0.57      0.44         7
+        Padi       0.75      0.43      0.55         7
+       Lotus       1.00      0.20      0.33         5
+
+    accuracy                           0.38        26
+   macro avg       0.58      0.37      0.39        26
+weighted avg       0.55      0.38      0.39        26
